@@ -22,9 +22,9 @@ def calc_tdee(bmr):
 
 # Считает белки, жиры и углеводы
 def calc_pfс(weight, bmr, tdee_min, tdee_max): # weight - вес в кг, bmr, tdee_min, tdee_max - для высчитывания углеводов исходя из белков, жиров и калоража
-    global protein_min, protein_max,
-    global fat_min, fat_max,
-    global carbohydrates_bmr_min, carbohydrates_bmr_max,
+    global protein_min, protein_max
+    global fat_min, fat_max
+    global carbohydrates_bmr_min, carbohydrates_bmr_max
     global carbohydrates_tdee_min, carbohydrates_tdee_max
     
     protein_min = weight * 1.6 # считает минимальные и максимальные значения для БЖУ, чтобы был диапазон
