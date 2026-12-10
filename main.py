@@ -25,7 +25,6 @@ tdee_minimal, tdee_weak, tdee_moderate, tdee_high, tdee_extreme = calc_tdee(bmr)
 tdee_min = tdee_minimal
 tdee_max = tdee_extreme
 protein, fat, carbohydrates_bmr, carbohydrates_tdee_min, carbohydrates_tdee_max = calc_pfc(weight, bmr, tdee_min, tdee_max)
+water_35ml, water_45ml = calc_water(weight)
 
-print(bmr)
-print(tdee_min, tdee_max)
-print(protein, fat, carbohydrates_bmr, carbohydrates_tdee_min, carbohydrates_tdee_max)
+print(water_35ml, water_45ml)

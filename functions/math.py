@@ -34,3 +34,9 @@ def calc_pfc(weight, bmr, tdee_min, tdee_max): # weight - вес в кг, bmr, t
         fat,
         carbohydrates_bmr, carbohydrates_tdee_min, carbohydrates_tdee_max
     )
+
+def calc_water(weight): # количество воды в день. weight - вес в кг
+    ml35 = weight * 35
+    ml45 = weight * 45
+
+    return ml35, ml45
