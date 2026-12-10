@@ -6,9 +6,9 @@ clear_cons()
 while True:
     print("Введите вес в кг, рост в см, возраст в годах:")
     
-    weight = input()
-    height = input()
-    age = input()
+    weight = input("Вес: ")
+    height = input("Рост: ")
+    age = input("Возраст: ")
 
     try:
         weight = float(weight)
