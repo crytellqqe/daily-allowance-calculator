@@ -1,4 +1,5 @@
 from functions.functions import clear_cons
+from functions.math import *
 
 clear_cons()
 
@@ -18,3 +19,6 @@ while True:
     except ValueError:
         clear_cons()
         print("Вы ввели не число!")
+
+bmr = calc_bmr(weight, height, age)
+print(bmr)
