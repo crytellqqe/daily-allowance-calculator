@@ -1,8 +1,6 @@
 # Считает общую норму без активности
 def calc_bmr(weight, height, age): # weight - вес в кг, height - рост в см, age - возраст в годах
-    global bmr
-
-    bmr = (10 * weight) + (6.25 * height) - (5 * age) + 5 # для мужчины
+    return (10 * weight) + (6.25 * height) - (5 * age) + 5 # для мужчины
 
 # Коэффиценты
 k_min = 1.2
