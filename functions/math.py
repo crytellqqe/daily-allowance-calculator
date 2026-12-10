@@ -20,21 +20,17 @@ def calc_tdee(bmr):
 
 # Считает белки, жиры и углеводы
 def calc_pfc(weight, bmr, tdee_min, tdee_max): # weight - вес в кг, bmr, tdee_min, tdee_max - для высчитывания углеводов исходя из белков, жиров и калоража 
-    protein_min = weight * 1.6 # считает минимальные и максимальные значения для БЖУ, чтобы был диапазон
-    protein_max = weight * 2
+    protein = weight * 2 # считает минимальные и максимальные значения для БЖУ, чтобы был диапазон
 
-    fat_min = weight * 0.8
-    fat_max = weight * 1
+    fat = weight * 1
 
-    carbohydrates_bmr_min = (bmr - (protein_min * 4 + fat_min * 9)) / 4 # углеводы от BMR с минимальным БЖ
-    carbohydrates_bmr_max = (bmr - (protein_max * 4 + fat_max * 9)) / 4 # углеводы от BMR с максимальным БЖ
+    carbohydrates_bmr = (bmr - (protein * 4 + fat * 9)) / 4 # углеводы от BMR
 
-    carbohydrates_tdee_min = (tdee_min - (protein_min * 4 + fat_min * 9)) / 4 # углеводы от TDEE с минимальными K и БЖ
-    carbohydrates_tdee_max = (tdee_max - (protein_max * 4 + fat_max * 9)) / 4 # углеводы от TDEE с максимальными K и БЖ\\
+    carbohydrates_tdee_min = (tdee_min - (protein * 4 + fat * 9)) / 4 # углеводы от TDEE с минимальными K
+    carbohydrates_tdee_max = (tdee_max - (protein * 4 + fat * 9)) / 4 # углеводы от TDEE с максимальным K
 
     return (
-        protein_min, protein_max,
-        fat_min, fat_max,
-        carbohydrates_bmr_min, carbohydrates_bmr_max,
-        carbohydrates_tdee_min, carbohydrates_tdee_max
+        protein,
+        fat,
+        carbohydrates_bmr, carbohydrates_tdee_min, carbohydrates_tdee_max
     )
